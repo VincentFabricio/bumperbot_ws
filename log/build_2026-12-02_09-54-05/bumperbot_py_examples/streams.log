@@ -1,0 +1,81 @@
+[2.152s] Invoking command in '/home/vincent/bumperbot_ws/src/Bumper-Bot/bumperbot_py_examples': AMENT_PREFIX_PATH=/home/vincent/bumperbot_ws/install/bumperbot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/vincent/bumperbot_ws/install/bumperbot_msgs:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/vincent/bumperbot_ws/install/bumperbot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/vincent/bumperbot_ws/build/bumperbot_py_examples/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages:/home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/bumperbot_py_examples build --build-base /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build install --record /home/vincent/bumperbot_ws/build/bumperbot_py_examples/install.log --install-scripts $base/lib/bumperbot_py_examples --single-version-externally-managed install_data
+[2.692s] running egg_info
+[2.692s] creating ../../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info
+[2.732s] writing ../../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/PKG-INFO
+[2.733s] writing dependency_links to ../../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/dependency_links.txt
+[2.733s] writing entry points to ../../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/entry_points.txt
+[2.733s] writing requirements to ../../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/requires.txt
+[2.733s] writing top-level names to ../../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/top_level.txt
+[2.734s] writing manifest file '../../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/SOURCES.txt'
+[2.814s] reading manifest file '../../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/SOURCES.txt'
+[2.815s] writing manifest file '../../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/SOURCES.txt'
+[2.815s] running build
+[2.816s] running build_py
+[2.816s] creating /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build
+[2.816s] creating /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib
+[2.816s] creating /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples
+[2.817s] copying bumperbot_py_examples/simple_service_server.py -> /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples
+[2.817s] copying bumperbot_py_examples/simple_tf_kinematics.py -> /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples
+[2.817s] copying bumperbot_py_examples/simple_subscriber.py -> /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples
+[2.817s] copying bumperbot_py_examples/simple_publisher.py -> /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples
+[2.818s] copying bumperbot_py_examples/simple_service_client.py -> /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples
+[2.818s] copying bumperbot_py_examples/simple_lifecycle_node.py -> /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples
+[2.818s] copying bumperbot_py_examples/simple_parameter.py -> /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples
+[2.818s] copying bumperbot_py_examples/simple_qos_publisher.py -> /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples
+[2.819s] copying bumperbot_py_examples/simple_turtlesim_kinematics.py -> /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples
+[2.819s] copying bumperbot_py_examples/simple_action_client.py -> /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples
+[2.819s] copying bumperbot_py_examples/simple_action_server.py -> /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples
+[2.820s] copying bumperbot_py_examples/__init__.py -> /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples
+[2.820s] copying bumperbot_py_examples/simple_qos_subscriber.py -> /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples
+[2.822s] running install
+[2.841s] running install_lib
+[2.898s] creating /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples
+[2.898s] copying /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples/simple_service_server.py -> /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples
+[2.899s] copying /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples/simple_tf_kinematics.py -> /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples
+[2.899s] copying /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples/simple_subscriber.py -> /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples
+[2.899s] copying /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples/simple_publisher.py -> /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples
+[2.900s] copying /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples/simple_service_client.py -> /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples
+[2.900s] copying /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples/simple_lifecycle_node.py -> /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples
+[2.900s] copying /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples/simple_parameter.py -> /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples
+[2.900s] copying /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples/simple_qos_publisher.py -> /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples
+[2.901s] copying /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples/simple_turtlesim_kinematics.py -> /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples
+[2.901s] copying /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples/simple_action_client.py -> /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples
+[2.901s] copying /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples/simple_action_server.py -> /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples
+[2.901s] copying /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples/__init__.py -> /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples
+[2.901s] copying /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples/simple_qos_subscriber.py -> /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples
+[2.902s] byte-compiling /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples/simple_service_server.py to simple_service_server.cpython-312.pyc
+[2.904s] byte-compiling /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples/simple_tf_kinematics.py to simple_tf_kinematics.cpython-312.pyc
+[2.906s] byte-compiling /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples/simple_subscriber.py to simple_subscriber.cpython-312.pyc
+[2.907s] byte-compiling /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples/simple_publisher.py to simple_publisher.cpython-312.pyc
+[2.908s] byte-compiling /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples/simple_service_client.py to simple_service_client.cpython-312.pyc
+[2.909s] byte-compiling /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples/simple_lifecycle_node.py to simple_lifecycle_node.cpython-312.pyc
+[2.910s] byte-compiling /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples/simple_parameter.py to simple_parameter.cpython-312.pyc
+[2.911s] byte-compiling /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples/simple_qos_publisher.py to simple_qos_publisher.cpython-312.pyc
+[2.913s] byte-compiling /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples/simple_turtlesim_kinematics.py to simple_turtlesim_kinematics.cpython-312.pyc
+[2.914s] byte-compiling /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples/simple_action_client.py to simple_action_client.cpython-312.pyc
+[2.917s] byte-compiling /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples/simple_action_server.py to simple_action_server.cpython-312.pyc
+[2.917s] byte-compiling /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples/__init__.py to __init__.cpython-312.pyc
+[2.918s] byte-compiling /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples/simple_qos_subscriber.py to simple_qos_subscriber.cpython-312.pyc
+[2.919s] running install_data
+[2.919s] creating /home/vincent/bumperbot_ws/install/bumperbot_py_examples/share/ament_index
+[2.920s] creating /home/vincent/bumperbot_ws/install/bumperbot_py_examples/share/ament_index/resource_index
+[2.920s] creating /home/vincent/bumperbot_ws/install/bumperbot_py_examples/share/ament_index/resource_index/packages
+[2.920s] copying resource/bumperbot_py_examples -> /home/vincent/bumperbot_ws/install/bumperbot_py_examples/share/ament_index/resource_index/packages
+[2.920s] copying package.xml -> /home/vincent/bumperbot_ws/install/bumperbot_py_examples/share/bumperbot_py_examples
+[2.920s] running install_egg_info
+[2.967s] Copying ../../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info to /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages/bumperbot_py_examples-0.0.0-py3.12.egg-info
+[2.969s] running install_scripts
+[3.254s] Installing simple_action_client script to /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/bumperbot_py_examples
+[3.254s] Installing simple_action_server script to /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/bumperbot_py_examples
+[3.254s] Installing simple_lifecycle_node script to /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/bumperbot_py_examples
+[3.255s] Installing simple_parameter script to /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/bumperbot_py_examples
+[3.255s] Installing simple_publisher script to /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/bumperbot_py_examples
+[3.255s] Installing simple_qos_publisher script to /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/bumperbot_py_examples
+[3.256s] Installing simple_qos_subscriber script to /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/bumperbot_py_examples
+[3.256s] Installing simple_service_client script to /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/bumperbot_py_examples
+[3.256s] Installing simple_service_server script to /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/bumperbot_py_examples
+[3.256s] Installing simple_subscriber script to /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/bumperbot_py_examples
+[3.256s] Installing simple_tf_kinematics script to /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/bumperbot_py_examples
+[3.257s] Installing simple_turtlesim_kinematics script to /home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/bumperbot_py_examples
+[3.257s] writing list of installed files to '/home/vincent/bumperbot_ws/build/bumperbot_py_examples/install.log'
+[3.313s] Invoked command in '/home/vincent/bumperbot_ws/src/Bumper-Bot/bumperbot_py_examples' returned '0': AMENT_PREFIX_PATH=/home/vincent/bumperbot_ws/install/bumperbot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/vincent/bumperbot_ws/install/bumperbot_msgs:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/vincent/bumperbot_ws/install/bumperbot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/vincent/bumperbot_ws/build/bumperbot_py_examples/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vincent/bumperbot_ws/install/bumperbot_py_examples/lib/python3.12/site-packages:/home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/bumperbot_py_examples build --build-base /home/vincent/bumperbot_ws/build/bumperbot_py_examples/build install --record /home/vincent/bumperbot_ws/build/bumperbot_py_examples/install.log --install-scripts $base/lib/bumperbot_py_examples --single-version-externally-managed install_data

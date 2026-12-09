@@ -1,0 +1,25 @@
+[1.552s] Invoking command in '/home/vincent/bumperbot_ws/src/bumperbot_py_test': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/vincent/bumperbot_ws/build/bumperbot_py_test/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vincent/bumperbot_ws/install/bumperbot_py_test/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bumperbot_py_test build --build-base /home/vincent/bumperbot_ws/build/bumperbot_py_test/build install --record /home/vincent/bumperbot_ws/build/bumperbot_py_test/install.log --install-scripts $base/lib/bumperbot_py_test --single-version-externally-managed install_data
+[1.865s] running egg_info
+[1.888s] writing ../../build/bumperbot_py_test/bumperbot_py_test.egg-info/PKG-INFO
+[1.889s] writing dependency_links to ../../build/bumperbot_py_test/bumperbot_py_test.egg-info/dependency_links.txt
+[1.889s] writing entry points to ../../build/bumperbot_py_test/bumperbot_py_test.egg-info/entry_points.txt
+[1.889s] writing requirements to ../../build/bumperbot_py_test/bumperbot_py_test.egg-info/requires.txt
+[1.889s] writing top-level names to ../../build/bumperbot_py_test/bumperbot_py_test.egg-info/top_level.txt
+[1.937s] reading manifest file '../../build/bumperbot_py_test/bumperbot_py_test.egg-info/SOURCES.txt'
+[1.938s] writing manifest file '../../build/bumperbot_py_test/bumperbot_py_test.egg-info/SOURCES.txt'
+[1.938s] running build
+[1.938s] running build_py
+[1.938s] copying bumperbot_py_test/simple_subcriber.py -> /home/vincent/bumperbot_ws/build/bumperbot_py_test/build/lib/bumperbot_py_test
+[1.939s] running install
+[1.946s] running install_lib
+[1.968s] copying /home/vincent/bumperbot_ws/build/bumperbot_py_test/build/lib/bumperbot_py_test/simple_subcriber.py -> /home/vincent/bumperbot_ws/install/bumperbot_py_test/lib/python3.12/site-packages/bumperbot_py_test
+[1.969s] byte-compiling /home/vincent/bumperbot_ws/install/bumperbot_py_test/lib/python3.12/site-packages/bumperbot_py_test/simple_subcriber.py to simple_subcriber.cpython-312.pyc
+[1.969s] running install_data
+[1.969s] running install_egg_info
+[1.996s] removing '/home/vincent/bumperbot_ws/install/bumperbot_py_test/lib/python3.12/site-packages/bumperbot_py_test-0.0.0-py3.12.egg-info' (and everything under it)
+[1.996s] Copying ../../build/bumperbot_py_test/bumperbot_py_test.egg-info to /home/vincent/bumperbot_ws/install/bumperbot_py_test/lib/python3.12/site-packages/bumperbot_py_test-0.0.0-py3.12.egg-info
+[1.998s] running install_scripts
+[2.151s] Installing simple_publisher script to /home/vincent/bumperbot_ws/install/bumperbot_py_test/lib/bumperbot_py_test
+[2.152s] Installing simple_subscriber script to /home/vincent/bumperbot_ws/install/bumperbot_py_test/lib/bumperbot_py_test
+[2.152s] writing list of installed files to '/home/vincent/bumperbot_ws/build/bumperbot_py_test/install.log'
+[2.188s] Invoked command in '/home/vincent/bumperbot_ws/src/bumperbot_py_test' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/vincent/bumperbot_ws/build/bumperbot_py_test/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vincent/bumperbot_ws/install/bumperbot_py_test/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bumperbot_py_test build --build-base /home/vincent/bumperbot_ws/build/bumperbot_py_test/build install --record /home/vincent/bumperbot_ws/build/bumperbot_py_test/install.log --install-scripts $base/lib/bumperbot_py_test --single-version-externally-managed install_data

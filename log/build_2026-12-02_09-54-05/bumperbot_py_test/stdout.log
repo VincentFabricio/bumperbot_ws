@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/bumperbot_py_test/bumperbot_py_test.egg-info
+writing ../../build/bumperbot_py_test/bumperbot_py_test.egg-info/PKG-INFO
+writing dependency_links to ../../build/bumperbot_py_test/bumperbot_py_test.egg-info/dependency_links.txt
+writing entry points to ../../build/bumperbot_py_test/bumperbot_py_test.egg-info/entry_points.txt
+writing requirements to ../../build/bumperbot_py_test/bumperbot_py_test.egg-info/requires.txt
+writing top-level names to ../../build/bumperbot_py_test/bumperbot_py_test.egg-info/top_level.txt
+writing manifest file '../../build/bumperbot_py_test/bumperbot_py_test.egg-info/SOURCES.txt'
+reading manifest file '../../build/bumperbot_py_test/bumperbot_py_test.egg-info/SOURCES.txt'
+writing manifest file '../../build/bumperbot_py_test/bumperbot_py_test.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/vincent/bumperbot_ws/build/bumperbot_py_test/build
+creating /home/vincent/bumperbot_ws/build/bumperbot_py_test/build/lib
+creating /home/vincent/bumperbot_ws/build/bumperbot_py_test/build/lib/bumperbot_py_test
+copying bumperbot_py_test/simple_publisher.py -> /home/vincent/bumperbot_ws/build/bumperbot_py_test/build/lib/bumperbot_py_test
+copying bumperbot_py_test/__init__.py -> /home/vincent/bumperbot_ws/build/bumperbot_py_test/build/lib/bumperbot_py_test
+running install
+running install_lib
+creating /home/vincent/bumperbot_ws/install/bumperbot_py_test/lib/python3.12/site-packages/bumperbot_py_test
+copying /home/vincent/bumperbot_ws/build/bumperbot_py_test/build/lib/bumperbot_py_test/simple_publisher.py -> /home/vincent/bumperbot_ws/install/bumperbot_py_test/lib/python3.12/site-packages/bumperbot_py_test
+copying /home/vincent/bumperbot_ws/build/bumperbot_py_test/build/lib/bumperbot_py_test/__init__.py -> /home/vincent/bumperbot_ws/install/bumperbot_py_test/lib/python3.12/site-packages/bumperbot_py_test
+byte-compiling /home/vincent/bumperbot_ws/install/bumperbot_py_test/lib/python3.12/site-packages/bumperbot_py_test/simple_publisher.py to simple_publisher.cpython-312.pyc
+byte-compiling /home/vincent/bumperbot_ws/install/bumperbot_py_test/lib/python3.12/site-packages/bumperbot_py_test/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/vincent/bumperbot_ws/install/bumperbot_py_test/share/ament_index
+creating /home/vincent/bumperbot_ws/install/bumperbot_py_test/share/ament_index/resource_index
+creating /home/vincent/bumperbot_ws/install/bumperbot_py_test/share/ament_index/resource_index/packages
+copying resource/bumperbot_py_test -> /home/vincent/bumperbot_ws/install/bumperbot_py_test/share/ament_index/resource_index/packages
+copying package.xml -> /home/vincent/bumperbot_ws/install/bumperbot_py_test/share/bumperbot_py_test
+running install_egg_info
+Copying ../../build/bumperbot_py_test/bumperbot_py_test.egg-info to /home/vincent/bumperbot_ws/install/bumperbot_py_test/lib/python3.12/site-packages/bumperbot_py_test-0.0.0-py3.12.egg-info
+running install_scripts
+Installing simple_publisher script to /home/vincent/bumperbot_ws/install/bumperbot_py_test/lib/bumperbot_py_test
+writing list of installed files to '/home/vincent/bumperbot_ws/build/bumperbot_py_test/install.log'

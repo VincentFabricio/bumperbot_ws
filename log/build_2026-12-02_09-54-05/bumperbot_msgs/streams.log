@@ -1,0 +1,334 @@
+[0.060s] Invoking command in '/home/vincent/bumperbot_ws/build/bumperbot_msgs': CMAKE_PREFIX_PATH=/home/vincent/bumperbot_ws/install/my_cpp_package:/home/vincent/bumperbot_ws/install/bumperbot_firmware:/home/vincent/bumperbot_ws/install/bumperbot_description:/home/vincent/bumperbot_ws/install/bumperbot_cpp_test:/home/vincent/bumperbot_ws/install/my_python_pkg:/home/vincent/bumperbot_ws/install/bumperbot_py_test:/home/vincent/ros2_jazzy/install/robot_py:/home/vincent/ros2_jazzy/install/my_robot_python:/home/vincent/ros2_jazzy/install/lifecycle_py:/home/vincent/ros2_jazzy/install/executors_py:/home/vincent/ros2_jazzy/install/components_py:/home/vincent/ros2_jazzy/install/actions_py:/opt/ros/jazzy:/home/vincent/ros2_jazzy/install/rplidar_ros:/home/vincent/ros2_jazzy/install/robot_cpp:/home/vincent/ros2_jazzy/install/my_robot_cpp:/home/vincent/ros2_jazzy/install/my_robot_bringup:/home/vincent/ros2_jazzy/install/lifecycle_cpp:/home/vincent/ros2_jazzy/install/final_project:/home/vincent/ros2_jazzy/install/executors_cpp:/home/vincent/ros2_jazzy/install/components_cpp:/home/vincent/ros2_jazzy/install/actions_cpp:/home/vincent/ros2_jazzy/install/my_robot_interfaces:/home/vincent/ros2_jazzy/install/my_robot_hardware:/home/vincent/ros2_jazzy/install/my_robot_description:/home/vincent/ros2_jazzy/install/dynamixel_test:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/vincent/bumperbot_ws/src/Bumper-Bot/bumperbot_msgs -DCMAKE_INSTALL_PREFIX=/home/vincent/bumperbot_ws/install/bumperbot_msgs
+[0.213s] -- The C compiler identification is GNU 13.3.0
+[0.339s] -- The CXX compiler identification is GNU 13.3.0
+[0.375s] -- Detecting C compiler ABI info
+[0.557s] -- Detecting C compiler ABI info - done
+[0.581s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.582s] -- Detecting C compile features
+[0.583s] -- Detecting C compile features - done
+[0.605s] -- Detecting CXX compiler ABI info
+[0.813s] -- Detecting CXX compiler ABI info - done
+[0.844s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.844s] -- Detecting CXX compile features
+[0.849s] -- Detecting CXX compile features - done
+[0.867s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.315s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.563s] -- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[1.669s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.698s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.740s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.784s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.877s] -- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[1.928s] -- Found rosidl_adapter: 4.6.10 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[3.092s] -- Found ament_cmake_ros: 0.12.2 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[6.986s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[8.615s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[8.641s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[9.383s] -- Found PythonExtra: /usr/bin/python3  
+[11.461s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[12.112s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[12.227s] -- Configuring done (12.2s)
+[12.679s] -- Generating done (0.3s)
+[12.775s] -- Build files have been written to: /home/vincent/bumperbot_ws/build/bumperbot_msgs
+[12.844s] Invoked command in '/home/vincent/bumperbot_ws/build/bumperbot_msgs' returned '0': CMAKE_PREFIX_PATH=/home/vincent/bumperbot_ws/install/my_cpp_package:/home/vincent/bumperbot_ws/install/bumperbot_firmware:/home/vincent/bumperbot_ws/install/bumperbot_description:/home/vincent/bumperbot_ws/install/bumperbot_cpp_test:/home/vincent/bumperbot_ws/install/my_python_pkg:/home/vincent/bumperbot_ws/install/bumperbot_py_test:/home/vincent/ros2_jazzy/install/robot_py:/home/vincent/ros2_jazzy/install/my_robot_python:/home/vincent/ros2_jazzy/install/lifecycle_py:/home/vincent/ros2_jazzy/install/executors_py:/home/vincent/ros2_jazzy/install/components_py:/home/vincent/ros2_jazzy/install/actions_py:/opt/ros/jazzy:/home/vincent/ros2_jazzy/install/rplidar_ros:/home/vincent/ros2_jazzy/install/robot_cpp:/home/vincent/ros2_jazzy/install/my_robot_cpp:/home/vincent/ros2_jazzy/install/my_robot_bringup:/home/vincent/ros2_jazzy/install/lifecycle_cpp:/home/vincent/ros2_jazzy/install/final_project:/home/vincent/ros2_jazzy/install/executors_cpp:/home/vincent/ros2_jazzy/install/components_cpp:/home/vincent/ros2_jazzy/install/actions_cpp:/home/vincent/ros2_jazzy/install/my_robot_interfaces:/home/vincent/ros2_jazzy/install/my_robot_hardware:/home/vincent/ros2_jazzy/install/my_robot_description:/home/vincent/ros2_jazzy/install/dynamixel_test:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/vincent/bumperbot_ws/src/Bumper-Bot/bumperbot_msgs -DCMAKE_INSTALL_PREFIX=/home/vincent/bumperbot_ws/install/bumperbot_msgs
+[12.845s] Invoking command in '/home/vincent/bumperbot_ws/build/bumperbot_msgs': CMAKE_PREFIX_PATH=/home/vincent/bumperbot_ws/install/my_cpp_package:/home/vincent/bumperbot_ws/install/bumperbot_firmware:/home/vincent/bumperbot_ws/install/bumperbot_description:/home/vincent/bumperbot_ws/install/bumperbot_cpp_test:/home/vincent/bumperbot_ws/install/my_python_pkg:/home/vincent/bumperbot_ws/install/bumperbot_py_test:/home/vincent/ros2_jazzy/install/robot_py:/home/vincent/ros2_jazzy/install/my_robot_python:/home/vincent/ros2_jazzy/install/lifecycle_py:/home/vincent/ros2_jazzy/install/executors_py:/home/vincent/ros2_jazzy/install/components_py:/home/vincent/ros2_jazzy/install/actions_py:/opt/ros/jazzy:/home/vincent/ros2_jazzy/install/rplidar_ros:/home/vincent/ros2_jazzy/install/robot_cpp:/home/vincent/ros2_jazzy/install/my_robot_cpp:/home/vincent/ros2_jazzy/install/my_robot_bringup:/home/vincent/ros2_jazzy/install/lifecycle_cpp:/home/vincent/ros2_jazzy/install/final_project:/home/vincent/ros2_jazzy/install/executors_cpp:/home/vincent/ros2_jazzy/install/components_cpp:/home/vincent/ros2_jazzy/install/actions_cpp:/home/vincent/ros2_jazzy/install/my_robot_interfaces:/home/vincent/ros2_jazzy/install/my_robot_hardware:/home/vincent/ros2_jazzy/install/my_robot_description:/home/vincent/ros2_jazzy/install/dynamixel_test:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/vincent/bumperbot_ws/build/bumperbot_msgs -- -j8 -l8
+[16.244s] [  0%] Built target ament_cmake_python_copy_bumperbot_msgs
+[16.244s] [  1%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[16.244s] [  3%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[16.244s] [  3%] Built target bumperbot_msgs__rs
+[16.260s] running egg_info
+[16.260s] creating bumperbot_msgs.egg-info
+[16.260s] writing bumperbot_msgs.egg-info/PKG-INFO
+[16.260s] writing dependency_links to bumperbot_msgs.egg-info/dependency_links.txt
+[16.260s] writing top-level names to bumperbot_msgs.egg-info/top_level.txt
+[16.261s] writing manifest file 'bumperbot_msgs.egg-info/SOURCES.txt'
+[16.261s] [  3%] Built target bumperbot_msgs__rosidl_generator_type_description
+[16.261s] [  5%] [34m[1mGenerating C code for ROS interfaces[0m
+[16.261s] [  7%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[16.261s] reading manifest file 'bumperbot_msgs.egg-info/SOURCES.txt'
+[16.261s] writing manifest file 'bumperbot_msgs.egg-info/SOURCES.txt'
+[16.262s] [  7%] Built target ament_cmake_python_build_bumperbot_msgs_egg
+[20.620s] [  7%] Built target bumperbot_msgs__cpp
+[21.424s] [  9%] [32mBuilding C object CMakeFiles/bumperbot_msgs__rosidl_generator_c.dir/rosidl_generator_c/bumperbot_msgs/action/detail/fibonacci__functions.c.o[0m
+[21.446s] [ 10%] [32mBuilding C object CMakeFiles/bumperbot_msgs__rosidl_generator_c.dir/rosidl_generator_c/bumperbot_msgs/action/detail/fibonacci__description.c.o[0m
+[21.456s] [ 12%] [32mBuilding C object CMakeFiles/bumperbot_msgs__rosidl_generator_c.dir/rosidl_generator_c/bumperbot_msgs/action/detail/fibonacci__type_support.c.o[0m
+[21.463s] [ 14%] [32mBuilding C object CMakeFiles/bumperbot_msgs__rosidl_generator_c.dir/rosidl_generator_c/bumperbot_msgs/srv/detail/get_transform__functions.c.o[0m
+[21.472s] [ 16%] [32mBuilding C object CMakeFiles/bumperbot_msgs__rosidl_generator_c.dir/rosidl_generator_c/bumperbot_msgs/srv/detail/add_two_ints__description.c.o[0m
+[21.484s] [ 18%] [32mBuilding C object CMakeFiles/bumperbot_msgs__rosidl_generator_c.dir/rosidl_generator_c/bumperbot_msgs/srv/detail/add_two_ints__functions.c.o[0m
+[21.494s] [ 20%] [32mBuilding C object CMakeFiles/bumperbot_msgs__rosidl_generator_c.dir/rosidl_generator_c/bumperbot_msgs/srv/detail/add_two_ints__type_support.c.o[0m
+[21.498s] [ 21%] [32mBuilding C object CMakeFiles/bumperbot_msgs__rosidl_generator_c.dir/rosidl_generator_c/bumperbot_msgs/srv/detail/get_transform__description.c.o[0m
+[21.867s] [ 23%] [32mBuilding C object CMakeFiles/bumperbot_msgs__rosidl_generator_c.dir/rosidl_generator_c/bumperbot_msgs/srv/detail/get_transform__type_support.c.o[0m
+[22.275s] [ 25%] [32m[1mLinking C shared library libbumperbot_msgs__rosidl_generator_c.so[0m
+[22.521s] [ 25%] Built target bumperbot_msgs__rosidl_generator_c
+[22.593s] [ 27%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[22.593s] [ 30%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[22.593s] [ 30%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[22.609s] [ 32%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[22.621s] [ 34%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[22.635s] [ 36%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[24.932s] [ 40%] [32mBuilding CXX object CMakeFiles/bumperbot_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/bumperbot_msgs/action/fibonacci__type_support.cpp.o[0m
+[24.937s] [ 40%] [32mBuilding CXX object CMakeFiles/bumperbot_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/bumperbot_msgs/srv/add_two_ints__type_support.cpp.o[0m
+[24.966s] [ 41%] [32mBuilding CXX object CMakeFiles/bumperbot_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/bumperbot_msgs/srv/get_transform__type_support.cpp.o[0m
+[25.481s] [ 43%] [32m[1mLinking CXX shared library libbumperbot_msgs__rosidl_typesupport_c.so[0m
+[25.764s] [ 43%] Built target bumperbot_msgs__rosidl_typesupport_c
+[27.806s] [ 45%] [32mBuilding CXX object CMakeFiles/bumperbot_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/bumperbot_msgs/srv/detail/add_two_ints__type_support.cpp.o[0m
+[27.820s] [ 47%] [32mBuilding CXX object CMakeFiles/bumperbot_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/bumperbot_msgs/action/detail/fibonacci__type_support.cpp.o[0m
+[27.832s] [ 49%] [32mBuilding CXX object CMakeFiles/bumperbot_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/bumperbot_msgs/action/fibonacci__type_support.cpp.o[0m
+[27.864s] [ 50%] [32mBuilding CXX object CMakeFiles/bumperbot_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/bumperbot_msgs/srv/add_two_ints__type_support.cpp.o[0m
+[27.875s] [ 52%] [32mBuilding CXX object CMakeFiles/bumperbot_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/bumperbot_msgs/srv/detail/get_transform__type_support.cpp.o[0m
+[29.445s] [ 54%] [32mBuilding C object CMakeFiles/bumperbot_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/bumperbot_msgs/action/detail/fibonacci__type_support.c.o[0m
+[30.327s] [ 56%] [32mBuilding C object CMakeFiles/bumperbot_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/bumperbot_msgs/srv/detail/add_two_ints__type_support.c.o[0m
+[30.537s] [ 58%] [32mBuilding CXX object CMakeFiles/bumperbot_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/bumperbot_msgs/action/detail/dds_fastrtps/fibonacci__type_support.cpp.o[0m
+[30.918s] [ 60%] [32mBuilding C object CMakeFiles/bumperbot_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/bumperbot_msgs/srv/detail/get_transform__type_support.c.o[0m
+[31.338s] [ 61%] [32m[1mLinking C shared library libbumperbot_msgs__rosidl_typesupport_introspection_c.so[0m
+[31.486s] [ 61%] Built target bumperbot_msgs__rosidl_typesupport_introspection_c
+[32.417s] [ 63%] [32m[1mLinking CXX shared library libbumperbot_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[32.749s] [ 65%] [32mBuilding CXX object CMakeFiles/bumperbot_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/bumperbot_msgs/action/detail/fibonacci__type_support_c.cpp.o[0m
+[33.306s] [ 65%] Built target bumperbot_msgs__rosidl_typesupport_introspection_cpp
+[34.570s] [ 67%] [32mBuilding CXX object CMakeFiles/bumperbot_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/bumperbot_msgs/srv/get_transform__type_support.cpp.o[0m
+[35.531s] [ 69%] [32mBuilding CXX object CMakeFiles/bumperbot_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/bumperbot_msgs/srv/detail/get_transform__type_support_c.cpp.o[0m
+[37.428s] [ 70%] [32mBuilding CXX object CMakeFiles/bumperbot_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/bumperbot_msgs/srv/detail/add_two_ints__type_support_c.cpp.o[0m
+[37.520s] [ 72%] [32mBuilding CXX object CMakeFiles/bumperbot_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/bumperbot_msgs/srv/detail/dds_fastrtps/get_transform__type_support.cpp.o[0m
+[38.217s] [ 74%] [32m[1mLinking CXX shared library libbumperbot_msgs__rosidl_typesupport_cpp.so[0m
+[38.551s] [ 74%] Built target bumperbot_msgs__rosidl_typesupport_cpp
+[39.486s] [ 76%] [32m[1mLinking CXX shared library libbumperbot_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[39.713s] [ 76%] Built target bumperbot_msgs__rosidl_typesupport_fastrtps_c
+[40.714s] [ 78%] [32mBuilding CXX object CMakeFiles/bumperbot_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/bumperbot_msgs/srv/detail/dds_fastrtps/add_two_ints__type_support.cpp.o[0m
+[44.941s] [ 80%] [32m[1mLinking CXX shared library libbumperbot_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[45.442s] [ 80%] Built target bumperbot_msgs__rosidl_typesupport_fastrtps_cpp
+[45.564s] [ 80%] Built target bumperbot_msgs
+[45.698s] [ 81%] [34m[1mGenerating Python code for ROS interfaces[0m
+[51.728s] [ 81%] Built target bumperbot_msgs__py
+[51.804s] [ 83%] [32mBuilding C object CMakeFiles/bumperbot_msgs__rosidl_generator_py.dir/rosidl_generator_py/bumperbot_msgs/action/_fibonacci_s.c.o[0m
+[52.855s] [ 85%] [32mBuilding C object CMakeFiles/bumperbot_msgs__rosidl_generator_py.dir/rosidl_generator_py/bumperbot_msgs/srv/_get_transform_s.c.o[0m
+[53.733s] [ 87%] [32mBuilding C object CMakeFiles/bumperbot_msgs__rosidl_generator_py.dir/rosidl_generator_py/bumperbot_msgs/srv/_add_two_ints_s.c.o[0m
+[54.395s] [ 89%] [32m[1mLinking C shared library libbumperbot_msgs__rosidl_generator_py.so[0m
+[54.645s] [ 89%] Built target bumperbot_msgs__rosidl_generator_py
+[54.707s] [ 90%] [32mBuilding C object CMakeFiles/bumperbot_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/bumperbot_msgs/_bumperbot_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[55.228s] [ 92%] [32m[1mLinking C shared module rosidl_generator_py/bumperbot_msgs/bumperbot_msgs_s__rosidl_typesupport_fastrtps_c.so[0m
+[55.397s] [ 92%] Built target bumperbot_msgs_s__rosidl_typesupport_fastrtps_c
+[55.462s] [ 94%] [32mBuilding C object CMakeFiles/bumperbot_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/bumperbot_msgs/_bumperbot_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[56.155s] [ 96%] [32m[1mLinking C shared module rosidl_generator_py/bumperbot_msgs/bumperbot_msgs_s__rosidl_typesupport_c.so[0m
+[56.271s] [ 96%] Built target bumperbot_msgs_s__rosidl_typesupport_c
+[56.357s] [ 98%] [32mBuilding C object CMakeFiles/bumperbot_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/bumperbot_msgs/_bumperbot_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[57.319s] [100%] [32m[1mLinking C shared module rosidl_generator_py/bumperbot_msgs/bumperbot_msgs_s__rosidl_typesupport_introspection_c.so[0m
+[57.557s] [100%] Built target bumperbot_msgs_s__rosidl_typesupport_introspection_c
+[57.760s] Invoked command in '/home/vincent/bumperbot_ws/build/bumperbot_msgs' returned '0': CMAKE_PREFIX_PATH=/home/vincent/bumperbot_ws/install/my_cpp_package:/home/vincent/bumperbot_ws/install/bumperbot_firmware:/home/vincent/bumperbot_ws/install/bumperbot_description:/home/vincent/bumperbot_ws/install/bumperbot_cpp_test:/home/vincent/bumperbot_ws/install/my_python_pkg:/home/vincent/bumperbot_ws/install/bumperbot_py_test:/home/vincent/ros2_jazzy/install/robot_py:/home/vincent/ros2_jazzy/install/my_robot_python:/home/vincent/ros2_jazzy/install/lifecycle_py:/home/vincent/ros2_jazzy/install/executors_py:/home/vincent/ros2_jazzy/install/components_py:/home/vincent/ros2_jazzy/install/actions_py:/opt/ros/jazzy:/home/vincent/ros2_jazzy/install/rplidar_ros:/home/vincent/ros2_jazzy/install/robot_cpp:/home/vincent/ros2_jazzy/install/my_robot_cpp:/home/vincent/ros2_jazzy/install/my_robot_bringup:/home/vincent/ros2_jazzy/install/lifecycle_cpp:/home/vincent/ros2_jazzy/install/final_project:/home/vincent/ros2_jazzy/install/executors_cpp:/home/vincent/ros2_jazzy/install/components_cpp:/home/vincent/ros2_jazzy/install/actions_cpp:/home/vincent/ros2_jazzy/install/my_robot_interfaces:/home/vincent/ros2_jazzy/install/my_robot_hardware:/home/vincent/ros2_jazzy/install/my_robot_description:/home/vincent/ros2_jazzy/install/dynamixel_test:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/vincent/bumperbot_ws/build/bumperbot_msgs -- -j8 -l8
+[57.772s] Invoking command in '/home/vincent/bumperbot_ws/build/bumperbot_msgs': CMAKE_PREFIX_PATH=/home/vincent/bumperbot_ws/install/my_cpp_package:/home/vincent/bumperbot_ws/install/bumperbot_firmware:/home/vincent/bumperbot_ws/install/bumperbot_description:/home/vincent/bumperbot_ws/install/bumperbot_cpp_test:/home/vincent/bumperbot_ws/install/my_python_pkg:/home/vincent/bumperbot_ws/install/bumperbot_py_test:/home/vincent/ros2_jazzy/install/robot_py:/home/vincent/ros2_jazzy/install/my_robot_python:/home/vincent/ros2_jazzy/install/lifecycle_py:/home/vincent/ros2_jazzy/install/executors_py:/home/vincent/ros2_jazzy/install/components_py:/home/vincent/ros2_jazzy/install/actions_py:/opt/ros/jazzy:/home/vincent/ros2_jazzy/install/rplidar_ros:/home/vincent/ros2_jazzy/install/robot_cpp:/home/vincent/ros2_jazzy/install/my_robot_cpp:/home/vincent/ros2_jazzy/install/my_robot_bringup:/home/vincent/ros2_jazzy/install/lifecycle_cpp:/home/vincent/ros2_jazzy/install/final_project:/home/vincent/ros2_jazzy/install/executors_cpp:/home/vincent/ros2_jazzy/install/components_cpp:/home/vincent/ros2_jazzy/install/actions_cpp:/home/vincent/ros2_jazzy/install/my_robot_interfaces:/home/vincent/ros2_jazzy/install/my_robot_hardware:/home/vincent/ros2_jazzy/install/my_robot_description:/home/vincent/ros2_jazzy/install/dynamixel_test:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/vincent/bumperbot_ws/build/bumperbot_msgs
+[57.806s] -- Install configuration: ""
+[57.806s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/ament_index/resource_index/rosidl_interfaces/bumperbot_msgs
+[57.806s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/action/Fibonacci.json
+[57.807s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/srv/AddTwoInts.json
+[57.807s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/srv/GetTransform.json
+[57.807s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs
+[57.807s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/msg
+[57.808s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/msg/rosidl_generator_c__visibility_control.h
+[57.808s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv
+[57.808s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/add_two_ints.h
+[57.809s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail
+[57.809s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__type_support.c
+[57.809s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__type_support.c
+[57.811s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__type_support.h
+[57.811s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__struct.h
+[57.811s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__description.c
+[57.814s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__type_support.h
+[57.815s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__functions.c
+[57.817s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__description.c
+[57.817s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__functions.c
+[57.817s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__functions.h
+[57.817s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__functions.h
+[57.818s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__struct.h
+[57.818s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/get_transform.h
+[57.818s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action
+[57.818s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action/detail
+[57.818s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action/detail/fibonacci__type_support.h
+[57.819s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action/detail/fibonacci__functions.h
+[57.819s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action/detail/fibonacci__functions.c
+[57.819s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action/detail/fibonacci__type_support.c
+[57.819s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action/detail/fibonacci__struct.h
+[57.827s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action/detail/fibonacci__description.c
+[57.832s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action/fibonacci.h
+[57.832s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/environment/library_path.sh
+[57.839s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/environment/library_path.dsv
+[57.842s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_generator_c.so
+[57.842s] -- Set non-toolchain portion of runtime path of "/home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_generator_c.so" to ""
+[57.846s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs
+[57.847s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/msg
+[57.847s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[57.847s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv
+[57.847s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail
+[57.848s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__rosidl_typesupport_fastrtps_c.h
+[57.848s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__rosidl_typesupport_fastrtps_c.h
+[57.848s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action
+[57.865s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action/detail
+[57.867s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action/detail/fibonacci__rosidl_typesupport_fastrtps_c.h
+[57.868s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_typesupport_fastrtps_c.so
+[57.869s] -- Set non-toolchain portion of runtime path of "/home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[57.869s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs
+[57.869s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/msg
+[57.870s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[57.870s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv
+[57.870s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail
+[57.870s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__struct.hpp
+[57.871s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__builder.hpp
+[57.871s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__struct.hpp
+[57.871s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__type_support.hpp
+[57.871s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__type_support.hpp
+[57.874s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__traits.hpp
+[57.874s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__builder.hpp
+[57.874s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__traits.hpp
+[57.874s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/add_two_ints.hpp
+[57.875s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/get_transform.hpp
+[57.875s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action
+[57.875s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action/fibonacci.hpp
+[57.877s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action/detail
+[57.877s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action/detail/fibonacci__struct.hpp
+[57.877s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action/detail/fibonacci__type_support.hpp
+[57.877s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action/detail/fibonacci__builder.hpp
+[57.879s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action/detail/fibonacci__traits.hpp
+[57.879s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs
+[57.879s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/msg
+[57.880s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[57.880s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv
+[57.880s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail
+[57.880s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__rosidl_typesupport_fastrtps_cpp.hpp
+[57.881s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/dds_fastrtps
+[57.881s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__rosidl_typesupport_fastrtps_cpp.hpp
+[57.881s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action
+[57.884s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action/detail
+[57.885s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action/detail/fibonacci__rosidl_typesupport_fastrtps_cpp.hpp
+[57.885s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action/detail/dds_fastrtps
+[57.885s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_typesupport_fastrtps_cpp.so
+[57.885s] -- Set non-toolchain portion of runtime path of "/home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[57.886s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs
+[57.886s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/msg
+[57.886s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[57.886s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv
+[57.886s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail
+[57.887s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__type_support.c
+[57.887s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__type_support.c
+[57.887s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__rosidl_typesupport_introspection_c.h
+[57.887s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__rosidl_typesupport_introspection_c.h
+[57.892s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action
+[57.892s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action/detail
+[57.893s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action/detail/fibonacci__rosidl_typesupport_introspection_c.h
+[57.893s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action/detail/fibonacci__type_support.c
+[57.893s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_typesupport_introspection_c.so
+[57.893s] -- Set non-toolchain portion of runtime path of "/home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_typesupport_introspection_c.so" to ""
+[57.894s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_typesupport_c.so
+[57.896s] -- Set non-toolchain portion of runtime path of "/home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_typesupport_c.so" to ""
+[57.897s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs
+[57.897s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv
+[57.897s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail
+[57.898s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__type_support.cpp
+[57.898s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__rosidl_typesupport_introspection_cpp.hpp
+[57.898s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__type_support.cpp
+[57.899s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__rosidl_typesupport_introspection_cpp.hpp
+[57.899s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action
+[57.899s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action/detail
+[57.899s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action/detail/fibonacci__rosidl_typesupport_introspection_cpp.hpp
+[57.899s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/action/detail/fibonacci__type_support.cpp
+[57.900s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_typesupport_introspection_cpp.so
+[57.900s] -- Set non-toolchain portion of runtime path of "/home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[57.900s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_typesupport_cpp.so
+[57.901s] -- Set non-toolchain portion of runtime path of "/home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_typesupport_cpp.so" to ""
+[57.901s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/environment/pythonpath.sh
+[57.901s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/environment/pythonpath.dsv
+[57.901s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs-0.0.0-py3.12.egg-info
+[57.901s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs-0.0.0-py3.12.egg-info/SOURCES.txt
+[57.902s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs-0.0.0-py3.12.egg-info/PKG-INFO
+[57.902s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs-0.0.0-py3.12.egg-info/top_level.txt
+[57.902s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs-0.0.0-py3.12.egg-info/dependency_links.txt
+[57.902s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs
+[57.903s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/bumperbot_msgs_s__rosidl_typesupport_c.so
+[57.903s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/bumperbot_msgs_s__rosidl_typesupport_introspection_c.so
+[57.903s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/srv
+[57.904s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/srv/_get_transform_s.c
+[57.904s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/srv/_get_transform.py
+[57.904s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/srv/_add_two_ints_s.c
+[57.904s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/srv/_add_two_ints.py
+[57.905s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/srv/__init__.py
+[57.905s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/action
+[57.905s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/action/_fibonacci_s.c
+[57.905s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/action/_fibonacci.py
+[57.905s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/action/__init__.py
+[57.906s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/_bumperbot_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[57.906s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/_bumperbot_msgs_s.ep.rosidl_typesupport_c.c
+[57.906s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/bumperbot_msgs_s__rosidl_typesupport_fastrtps_c.so
+[57.906s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/__init__.py
+[57.907s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/_bumperbot_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[58.055s] Listing '/home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs'...
+[58.055s] Compiling '/home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/__init__.py'...
+[58.056s] Listing '/home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/action'...
+[58.056s] Compiling '/home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/action/__init__.py'...
+[58.056s] Compiling '/home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/action/_fibonacci.py'...
+[58.057s] Listing '/home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/srv'...
+[58.057s] Compiling '/home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/srv/__init__.py'...
+[58.057s] Compiling '/home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/srv/_add_two_ints.py'...
+[58.058s] Compiling '/home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/srv/_get_transform.py'...
+[58.077s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/bumperbot_msgs_s__rosidl_typesupport_fastrtps_c.so
+[58.078s] -- Set non-toolchain portion of runtime path of "/home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/bumperbot_msgs_s__rosidl_typesupport_fastrtps_c.so" to ""
+[58.078s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/bumperbot_msgs_s__rosidl_typesupport_introspection_c.so
+[58.080s] -- Set non-toolchain portion of runtime path of "/home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/bumperbot_msgs_s__rosidl_typesupport_introspection_c.so" to ""
+[58.081s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/bumperbot_msgs_s__rosidl_typesupport_c.so
+[58.083s] -- Set non-toolchain portion of runtime path of "/home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/python3.12/site-packages/bumperbot_msgs/bumperbot_msgs_s__rosidl_typesupport_c.so" to ""
+[58.083s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_generator_py.so
+[58.084s] -- Set non-toolchain portion of runtime path of "/home/vincent/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_generator_py.so" to ""
+[58.084s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/rust
+[58.084s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/rust/src
+[58.085s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/rust/src/lib.rs
+[58.085s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/rust/src/srv.rs
+[58.085s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/rust/src/srv
+[58.086s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/rust/src/srv/rmw.rs
+[58.086s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/rust/src/action
+[58.087s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/rust/src/action/rmw.rs
+[58.087s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/rust/src/action.rs
+[58.087s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/rust/build.rs
+[58.088s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/rust/Cargo.toml
+[58.088s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/action/Fibonacci.idl
+[58.088s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/srv/AddTwoInts.idl
+[58.088s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/srv/GetTransform.idl
+[58.088s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/action/Fibonacci.action
+[58.089s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/srv/AddTwoInts.srv
+[58.089s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/srv/GetTransform.srv
+[58.089s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/ament_index/resource_index/package_run_dependencies/bumperbot_msgs
+[58.089s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/ament_index/resource_index/parent_prefix_path/bumperbot_msgs
+[58.090s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/environment/ament_prefix_path.sh
+[58.090s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/environment/ament_prefix_path.dsv
+[58.090s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/environment/path.sh
+[58.090s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/environment/path.dsv
+[58.091s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/local_setup.bash
+[58.091s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/local_setup.sh
+[58.092s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/local_setup.zsh
+[58.093s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/local_setup.dsv
+[58.093s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/package.dsv
+[58.093s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/ament_index/resource_index/packages/bumperbot_msgs
+[58.094s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/export_bumperbot_msgs__rosidl_generator_cExport.cmake
+[58.095s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/export_bumperbot_msgs__rosidl_generator_cExport-noconfig.cmake
+[58.095s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/export_bumperbot_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[58.095s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/export_bumperbot_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[58.096s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/export_bumperbot_msgs__rosidl_generator_cppExport.cmake
+[58.097s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/export_bumperbot_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[58.097s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/export_bumperbot_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[58.098s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/bumperbot_msgs__rosidl_typesupport_introspection_cExport.cmake
+[58.098s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/bumperbot_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[58.099s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/bumperbot_msgs__rosidl_typesupport_cExport.cmake
+[58.099s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/bumperbot_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[58.099s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/bumperbot_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[58.099s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/bumperbot_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[58.100s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/bumperbot_msgs__rosidl_typesupport_cppExport.cmake
+[58.100s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/bumperbot_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[58.101s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/export_bumperbot_msgs__rosidl_generator_pyExport.cmake
+[58.102s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/export_bumperbot_msgs__rosidl_generator_pyExport-noconfig.cmake
+[58.102s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/rosidl_cmake-extras.cmake
+[58.102s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[58.103s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[58.104s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[58.105s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[58.105s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[58.106s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[58.107s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[58.108s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/bumperbot_msgsConfig.cmake
+[58.108s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/bumperbot_msgsConfig-version.cmake
+[58.110s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/package.xml
+[58.117s] Invoked command in '/home/vincent/bumperbot_ws/build/bumperbot_msgs' returned '0': CMAKE_PREFIX_PATH=/home/vincent/bumperbot_ws/install/my_cpp_package:/home/vincent/bumperbot_ws/install/bumperbot_firmware:/home/vincent/bumperbot_ws/install/bumperbot_description:/home/vincent/bumperbot_ws/install/bumperbot_cpp_test:/home/vincent/bumperbot_ws/install/my_python_pkg:/home/vincent/bumperbot_ws/install/bumperbot_py_test:/home/vincent/ros2_jazzy/install/robot_py:/home/vincent/ros2_jazzy/install/my_robot_python:/home/vincent/ros2_jazzy/install/lifecycle_py:/home/vincent/ros2_jazzy/install/executors_py:/home/vincent/ros2_jazzy/install/components_py:/home/vincent/ros2_jazzy/install/actions_py:/opt/ros/jazzy:/home/vincent/ros2_jazzy/install/rplidar_ros:/home/vincent/ros2_jazzy/install/robot_cpp:/home/vincent/ros2_jazzy/install/my_robot_cpp:/home/vincent/ros2_jazzy/install/my_robot_bringup:/home/vincent/ros2_jazzy/install/lifecycle_cpp:/home/vincent/ros2_jazzy/install/final_project:/home/vincent/ros2_jazzy/install/executors_cpp:/home/vincent/ros2_jazzy/install/components_cpp:/home/vincent/ros2_jazzy/install/actions_cpp:/home/vincent/ros2_jazzy/install/my_robot_interfaces:/home/vincent/ros2_jazzy/install/my_robot_hardware:/home/vincent/ros2_jazzy/install/my_robot_description:/home/vincent/ros2_jazzy/install/dynamixel_test:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/vincent/bumperbot_ws/build/bumperbot_msgs

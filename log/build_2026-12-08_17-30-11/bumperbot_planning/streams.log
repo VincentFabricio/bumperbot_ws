@@ -1,0 +1,58 @@
+[0.061s] Invoking command in '/home/vincent/bumperbot_ws/build/bumperbot_planning': CMAKE_PREFIX_PATH=/home/vincent/ros2_jazzy/install/robot_py:/home/vincent/ros2_jazzy/install/my_robot_python:/home/vincent/ros2_jazzy/install/lifecycle_py:/home/vincent/ros2_jazzy/install/executors_py:/home/vincent/ros2_jazzy/install/components_py:/home/vincent/ros2_jazzy/install/actions_py:/opt/ros/jazzy:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/vincent/bumperbot_ws/build/bumperbot_planning -- -j8 -l8
+[0.285s] [  0%] Built target ament_cmake_python_copy_bumperbot_planning
+[0.310s] [ 50%] Built target dijkstra_planner
+[0.316s] [100%] Built target a_star_planner
+[0.887s] running egg_info
+[0.939s] writing bumperbot_planning.egg-info/PKG-INFO
+[0.940s] writing dependency_links to bumperbot_planning.egg-info/dependency_links.txt
+[0.941s] writing top-level names to bumperbot_planning.egg-info/top_level.txt
+[1.054s] reading manifest file 'bumperbot_planning.egg-info/SOURCES.txt'
+[1.055s] writing manifest file 'bumperbot_planning.egg-info/SOURCES.txt'
+[1.215s] [100%] Built target ament_cmake_python_build_bumperbot_planning_egg
+[1.270s] Invoked command in '/home/vincent/bumperbot_ws/build/bumperbot_planning' returned '0': CMAKE_PREFIX_PATH=/home/vincent/ros2_jazzy/install/robot_py:/home/vincent/ros2_jazzy/install/my_robot_python:/home/vincent/ros2_jazzy/install/lifecycle_py:/home/vincent/ros2_jazzy/install/executors_py:/home/vincent/ros2_jazzy/install/components_py:/home/vincent/ros2_jazzy/install/actions_py:/opt/ros/jazzy:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/vincent/bumperbot_ws/build/bumperbot_planning -- -j8 -l8
+[1.308s] Invoking command in '/home/vincent/bumperbot_ws/build/bumperbot_planning': CMAKE_PREFIX_PATH=/home/vincent/ros2_jazzy/install/robot_py:/home/vincent/ros2_jazzy/install/my_robot_python:/home/vincent/ros2_jazzy/install/lifecycle_py:/home/vincent/ros2_jazzy/install/executors_py:/home/vincent/ros2_jazzy/install/components_py:/home/vincent/ros2_jazzy/install/actions_py:/opt/ros/jazzy:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/vincent/bumperbot_ws/build/bumperbot_planning
+[1.335s] -- Install configuration: ""
+[1.336s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/share/bumperbot_planning/environment/pythonpath.sh
+[1.337s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/share/bumperbot_planning/environment/pythonpath.dsv
+[1.338s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/lib/python3.12/site-packages/bumperbot_planning-0.0.0-py3.12.egg-info
+[1.338s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_planning/lib/python3.12/site-packages/bumperbot_planning-0.0.0-py3.12.egg-info/SOURCES.txt
+[1.352s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_planning/lib/python3.12/site-packages/bumperbot_planning-0.0.0-py3.12.egg-info/PKG-INFO
+[1.352s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_planning/lib/python3.12/site-packages/bumperbot_planning-0.0.0-py3.12.egg-info/top_level.txt
+[1.352s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_planning/lib/python3.12/site-packages/bumperbot_planning-0.0.0-py3.12.egg-info/dependency_links.txt
+[1.353s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/lib/python3.12/site-packages/bumperbot_planning
+[1.353s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/lib/python3.12/site-packages/bumperbot_planning/a_star_planner.py
+[1.353s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/lib/python3.12/site-packages/bumperbot_planning/dijkstra_planner.py
+[1.353s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/lib/python3.12/site-packages/bumperbot_planning/__init__.py
+[1.446s] Listing '/home/vincent/bumperbot_ws/install/bumperbot_planning/lib/python3.12/site-packages/bumperbot_planning'...
+[1.446s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/share/bumperbot_planning/global_planner_plugins.xml
+[1.446s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/lib/libdijkstra_planner.so
+[1.446s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/lib/liba_star_planner.so
+[1.446s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/include/include
+[1.447s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/include/include/bumperbot_planning
+[1.447s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/include/include/bumperbot_planning/dijkstra_planner.hpp
+[1.447s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/include/include/bumperbot_planning/a_star_planner.hpp
+[1.447s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/share/bumperbot_planning/global_planner_plugins.xml
+[1.447s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/lib/bumperbot_planning/a_star_planner.py
+[1.447s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/lib/bumperbot_planning/dijkstra_planner.py
+[1.447s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/share/bumperbot_planning/environment/library_path.sh
+[1.447s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/share/bumperbot_planning/environment/library_path.dsv
+[1.448s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/share/ament_index/resource_index/package_run_dependencies/bumperbot_planning
+[1.448s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/share/ament_index/resource_index/parent_prefix_path/bumperbot_planning
+[1.448s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/share/bumperbot_planning/environment/ament_prefix_path.sh
+[1.448s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/share/bumperbot_planning/environment/ament_prefix_path.dsv
+[1.448s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/share/bumperbot_planning/environment/path.sh
+[1.448s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/share/bumperbot_planning/environment/path.dsv
+[1.448s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/share/bumperbot_planning/local_setup.bash
+[1.448s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/share/bumperbot_planning/local_setup.sh
+[1.448s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/share/bumperbot_planning/local_setup.zsh
+[1.448s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/share/bumperbot_planning/local_setup.dsv
+[1.449s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_planning/share/bumperbot_planning/package.dsv
+[1.449s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/share/ament_index/resource_index/packages/bumperbot_planning
+[1.449s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/share/ament_index/resource_index/nav2_core__pluginlib__plugin/bumperbot_planning
+[1.449s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/share/bumperbot_planning/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.449s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/share/bumperbot_planning/cmake/ament_cmake_export_libraries-extras.cmake
+[1.449s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/share/bumperbot_planning/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.449s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/share/bumperbot_planning/cmake/bumperbot_planningConfig.cmake
+[1.450s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/share/bumperbot_planning/cmake/bumperbot_planningConfig-version.cmake
+[1.450s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_planning/share/bumperbot_planning/package.xml
+[1.460s] Invoked command in '/home/vincent/bumperbot_ws/build/bumperbot_planning' returned '0': CMAKE_PREFIX_PATH=/home/vincent/ros2_jazzy/install/robot_py:/home/vincent/ros2_jazzy/install/my_robot_python:/home/vincent/ros2_jazzy/install/lifecycle_py:/home/vincent/ros2_jazzy/install/executors_py:/home/vincent/ros2_jazzy/install/components_py:/home/vincent/ros2_jazzy/install/actions_py:/opt/ros/jazzy:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/vincent/bumperbot_ws/build/bumperbot_planning

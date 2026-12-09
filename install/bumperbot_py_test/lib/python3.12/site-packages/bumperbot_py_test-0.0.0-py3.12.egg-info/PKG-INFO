@@ -1,0 +1,8 @@
+Metadata-Version: 2.1
+Name: bumperbot-py-test
+Version: 0.0.0
+Summary: TODO: Package description
+Maintainer: vincent
+Maintainer-email: vncnt.mh@gmail.com
+License: TODO: License declaration
+Provides-Extra: test

@@ -1,0 +1,14 @@
+[01m[K/home/vincent/bumperbot_ws/src/bumperbot_cpp_test/src/simple_publisher.cpp:6:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kstad[m[K’ has not been declared
+    6 | using namespace [01;31m[Kstad[m[K::chrono_literals;
+      |                 [01;31m[K^~~~[m[K
+[01m[K/home/vincent/bumperbot_ws/src/bumperbot_cpp_test/src/simple_publisher.cpp:6:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kchrono_literals[m[K’ is not a namespace-name
+    6 | using namespace stad::[01;31m[Kchrono_literals[m[K;
+      |                       [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/vincent/bumperbot_ws/src/bumperbot_cpp_test/src/simple_publisher.cpp:[m[K In constructor ‘[01m[KSimplePublisher::[01;32m[KSimplePublisher[m[K()[m[K’:
+[01m[K/home/vincent/bumperbot_ws/src/bumperbot_cpp_test/src/simple_publisher.cpp:14:36:[m[K [01;31m[Kerror: [m[Kunable to find numeric literal operator ‘[01m[Koperator""s[m[K’
+   14 | timer_ = create_wall_timer([01;31m[K1s[m[K, std::bind(&SimplePublisher::timerCallback, this) );
+      |                            [01;31m[K^~[m[K
+
+gmake[2]: *** [CMakeFiles/simple_publisher.dir/build.make:76: CMakeFiles/simple_publisher.dir/src/simple_publisher.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/simple_publisher.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

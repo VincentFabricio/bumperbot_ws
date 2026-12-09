@@ -1,0 +1,27 @@
+[0.044s] Invoking command in '/home/vincent/bumperbot_ws/build/bumperbot_cpp_test': CMAKE_PREFIX_PATH=/home/vincent/ros2_jazzy/install/robot_py:/home/vincent/ros2_jazzy/install/my_robot_python:/home/vincent/ros2_jazzy/install/lifecycle_py:/home/vincent/ros2_jazzy/install/executors_py:/home/vincent/ros2_jazzy/install/components_py:/home/vincent/ros2_jazzy/install/actions_py:/opt/ros/jazzy:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/vincent/bumperbot_ws/build/bumperbot_cpp_test -- -j8 -l8
+[0.797s] [ 25%] [32mBuilding CXX object CMakeFiles/simple_subscriber.dir/src/simple_subscriber.cpp.o[0m
+[0.798s] [ 75%] Built target simple_publisher
+[8.010s] [100%] [32m[1mLinking CXX executable simple_subscriber[0m
+[8.283s] [100%] Built target simple_subscriber
+[8.295s] Invoked command in '/home/vincent/bumperbot_ws/build/bumperbot_cpp_test' returned '0': CMAKE_PREFIX_PATH=/home/vincent/ros2_jazzy/install/robot_py:/home/vincent/ros2_jazzy/install/my_robot_python:/home/vincent/ros2_jazzy/install/lifecycle_py:/home/vincent/ros2_jazzy/install/executors_py:/home/vincent/ros2_jazzy/install/components_py:/home/vincent/ros2_jazzy/install/actions_py:/opt/ros/jazzy:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/vincent/bumperbot_ws/build/bumperbot_cpp_test -- -j8 -l8
+[8.296s] Invoking command in '/home/vincent/bumperbot_ws/build/bumperbot_cpp_test': CMAKE_PREFIX_PATH=/home/vincent/ros2_jazzy/install/robot_py:/home/vincent/ros2_jazzy/install/my_robot_python:/home/vincent/ros2_jazzy/install/lifecycle_py:/home/vincent/ros2_jazzy/install/executors_py:/home/vincent/ros2_jazzy/install/components_py:/home/vincent/ros2_jazzy/install/actions_py:/opt/ros/jazzy:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/vincent/bumperbot_ws/build/bumperbot_cpp_test
+[8.304s] -- Install configuration: ""
+[8.304s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_cpp_test/lib/bumperbot_cpp_test/simple_publisher
+[8.304s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_cpp_test/lib/bumperbot_cpp_test/simple_subscriber
+[8.308s] -- Set non-toolchain portion of runtime path of "/home/vincent/bumperbot_ws/install/bumperbot_cpp_test/lib/bumperbot_cpp_test/simple_subscriber" to ""
+[8.308s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_cpp_test/share/ament_index/resource_index/package_run_dependencies/bumperbot_cpp_test
+[8.308s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_cpp_test/share/ament_index/resource_index/parent_prefix_path/bumperbot_cpp_test
+[8.308s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_cpp_test/share/bumperbot_cpp_test/environment/ament_prefix_path.sh
+[8.308s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_cpp_test/share/bumperbot_cpp_test/environment/ament_prefix_path.dsv
+[8.309s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_cpp_test/share/bumperbot_cpp_test/environment/path.sh
+[8.309s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_cpp_test/share/bumperbot_cpp_test/environment/path.dsv
+[8.309s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_cpp_test/share/bumperbot_cpp_test/local_setup.bash
+[8.309s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_cpp_test/share/bumperbot_cpp_test/local_setup.sh
+[8.309s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_cpp_test/share/bumperbot_cpp_test/local_setup.zsh
+[8.309s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_cpp_test/share/bumperbot_cpp_test/local_setup.dsv
+[8.309s] -- Installing: /home/vincent/bumperbot_ws/install/bumperbot_cpp_test/share/bumperbot_cpp_test/package.dsv
+[8.309s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_cpp_test/share/ament_index/resource_index/packages/bumperbot_cpp_test
+[8.309s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_cpp_test/share/bumperbot_cpp_test/cmake/bumperbot_cpp_testConfig.cmake
+[8.309s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_cpp_test/share/bumperbot_cpp_test/cmake/bumperbot_cpp_testConfig-version.cmake
+[8.309s] -- Up-to-date: /home/vincent/bumperbot_ws/install/bumperbot_cpp_test/share/bumperbot_cpp_test/package.xml
+[8.311s] Invoked command in '/home/vincent/bumperbot_ws/build/bumperbot_cpp_test' returned '0': CMAKE_PREFIX_PATH=/home/vincent/ros2_jazzy/install/robot_py:/home/vincent/ros2_jazzy/install/my_robot_python:/home/vincent/ros2_jazzy/install/lifecycle_py:/home/vincent/ros2_jazzy/install/executors_py:/home/vincent/ros2_jazzy/install/components_py:/home/vincent/ros2_jazzy/install/actions_py:/opt/ros/jazzy:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/vincent/bumperbot_ws/build/bumperbot_cpp_test
